@@ -6,6 +6,8 @@
 
 # Tanoshi
 
+<a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a>
+
 This is a custom theme for Visual Studio that I have created. It offers a clean and modern look, with a color scheme optimized for readability and easy navigation. 
 
 ## Features
